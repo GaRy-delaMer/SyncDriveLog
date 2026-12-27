@@ -1,0 +1,47 @@
+{
+  "id": "syncdrivelog",
+  "appId": "com.garydelamer.syncdrivelog",
+  "appAuthor": "GaRyDelaMer",
+  "appFolder": "SyncDriveLog",
+  "modName": "SYNCDRIVELOG",
+  "displayName": "SYNCDRIVELOG",
+  "fancyName": "SyncDriveLog",
+  "version": "1.0",
+  "author": "GaRy delaMer",
+  "zipName": "SyncDriveLog_v{version}.zip",
+  "images": {
+    "footer": "Remove the USB drive to reboot SYNC 3",
+    "cards": [
+      {
+        "icon": "fuel",
+        "title": "Fuel & Economy",
+        "subtitle": "Full/partial fills, L/100 & cost"
+      },
+      {
+        "icon": "trip",
+        "title": "Trips & Tolls",
+        "subtitle": "Distance, bridges & highway tolls"
+      },
+      {
+        "icon": "wrench",
+        "title": "Service & USB",
+        "subtitle": "Reminders, SQLite & CSV export"
+      }
+    ],
+    "completed": {
+      "badge": "INSTALLATION COMPLETED",
+      "title": "SyncDriveLog v{version} is ready!",
+      "body": "After reboot, open Apps -> Custom Apps -> SyncDriveLog to log fuel fills, trips, tolls and vehicle maintenance."
+    },
+    "uninstalled": {
+      "badge": "App UNINSTALLED",
+      "title": "SyncDriveLog v{version} removed cleanly",
+      "body": "App files, icons, daemon and startup hooks were removed. Your SQLite logbook in fmods_mods_data is preserved."
+    },
+    "aborted": {
+      "badge": "INSTALLATION ABORTED",
+      "title": "Operation was stopped safely",
+      "body": "Verify that FMods Tools v3.3+ and Custom Apps Loader are installed and all SyncDriveLog files are on USB."
+    }
+  }
+}

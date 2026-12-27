@@ -1,0 +1,20 @@
+# Dossiers de compilation & test USB local
+dist/*
+!dist/ScreenShots.png
+staging/
+SyncMyMod/
+
+# Fichiers temporaires, logs & diagnostics
+*.bak
+*.tmp
+*.log
+*.diag
+autoinstall.sh.diag
+diag*.txt
+patch.log
+OLD_*
+
+# Fichiers systeme Windows / macOS
+Thumbs.db
+desktop.ini
+.DS_Store

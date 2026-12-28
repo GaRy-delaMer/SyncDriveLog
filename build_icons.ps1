@@ -1,13 +1,13 @@
 Add-Type -AssemblyName System.Drawing
 
-# BUILD Icones - SyncDriveLog (Custom Apps Loader + UI interne)
+# BUILD Icones - SyncDriveLog (Custom Apps Loader + UI interne via app.json)
 
 $Base       = $PSScriptRoot
-$ConfigPath = Join-Path $Base "mod.json"
+$ConfigPath = Join-Path $Base "app.jon"
 $AssetsDir  = Join-Path $Base "assets"
 $UiDir      = Join-Path $Base "SyncDriveLog\files\app\assets"
 
-if (-not (Test-Path $ConfigPath)) { throw "Fichier mod.json introuvable : $ConfigPath" }
+if (-not (Test-Path $ConfigPath)) { throw "Fichier app.jon introuvable : $ConfigPath" }
 New-Item -ItemType Directory -Path $AssetsDir, $UiDir -Force | Out-Null
 
 $null = Get-Content -Path $ConfigPath -Raw -Encoding UTF8 | ConvertFrom-Json

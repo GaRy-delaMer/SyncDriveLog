@@ -1,14 +1,14 @@
 $ErrorActionPreference = "Stop"
 
-# BUILD Mod - SyncDriveLog (source de verite : mod.json)
+# BUILD Mod - SyncDriveLog (source de verite : app.json)
 
 $Base       = $PSScriptRoot
-$ConfigPath = Join-Path $Base "mod.json"
+$ConfigPath = Join-Path $Base "app.json"
 $Stage      = Join-Path $Base "staging"
 $OutDir     = Join-Path $Base "dist"
 $Utf8NoBom  = New-Object System.Text.UTF8Encoding($false)
 
-if (-not (Test-Path $ConfigPath)) { throw "Fichier mod.json introuvable : $ConfigPath" }
+if (-not (Test-Path $ConfigPath)) { throw "Fichier app.json introuvable : $ConfigPath" }
 $Cfg = Get-Content -Path $ConfigPath -Raw -Encoding UTF8 | ConvertFrom-Json
 
 $ModVersion = $Cfg.version
